@@ -61,6 +61,9 @@ Status: Closed
 Classification: Authorized Test Activity
  
 Result: Successful File Integrity Monitoring Detection
+## Full Investigation Report
+
+[Read the complete SOC Analyst Investigation Report](docs/investigation-report.md)
  
 ## Skills Demonstrated
  
