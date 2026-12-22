@@ -141,6 +141,14 @@ Level 5.
 The investigation demonstrates how Wazuh provides
 visibility into monitored system changes and enables
 security analysts to review file integrity events.
+
+**SOC Analyst Skills Demonstrated:**
+- File Integrity Monitoring (FIM)
+- Windows Registry monitoring
+- SIEM event analysis
+- Security alert investigation
+- Event timeline analysis
+- Endpoint security monitoring
 ### Screenshot 4: Successful File Integrity Monitoring Detection
 
 ![Wazuh FIM File Modification Alert](screenshots/screenshots/Screenshot%202026-12-21%20101744.png)
@@ -183,14 +191,7 @@ analysts with actionable monitoring information.
 - File modification detection
 - Security event validation
 - Incident documentation
-**SOC Analyst Skills Demonstrated:**
 
-- File Integrity Monitoring (FIM)
-- Windows Registry monitoring
-- SIEM event analysis
-- Security alert investigation
-- Event timeline analysis
-- Endpoint security monitoring
 - ### Screenshot 5: File Modification and Integrity Analysis
 
 ![Wazuh File Modification Details](screenshots/screenshots/Screenshot%202026-12-21%20102443.png)
@@ -220,6 +221,29 @@ investigate changes to monitored files.
 - File metadata investigation
 - Cryptographic hash analysis
 - Security alert investigation
+- ### Screenshot 6: Wazuh Rule 550 and MITRE ATT&CK Mapping
+
+![Wazuh Rule 550 Investigation](screenshots/screenshots/Screenshot%202026-12-21%20102457.png)
+
+**Description:**
+
+This screenshot shows the detailed Wazuh FIM alert
+generated following an authorized file modification.
+
+The alert triggered Rule 550 with severity Level 7.
+
+Wazuh mapped the event to MITRE ATT&CK technique
+T1565.001 - Stored Data Manipulation.
+
+The investigation identified changes to file size,
+modification time, and cryptographic hashes.
+
+**SOC Analyst Skills Demonstrated:**
+- SIEM alert investigation
+- MITRE ATT&CK mapping
+- Cryptographic hash analysis
+- Security event classification
+- Incident documentation
 - ### Screenshot 7: Wazuh File Integrity Monitoring Configuration
 
 ![Wazuh FIM Configuration](screenshots/screenshots/Screenshot%202026-12-21%20092928.png)
