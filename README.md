@@ -74,5 +74,179 @@ Result: Successful File Integrity Monitoring Detection
  
 ## Evidence
  
-Screenshots and supporting investigation details
-are available in the screenshots and docs folders.
+### Screenshot 1: Wazuh Agent Configuration and Connectivity
+
+![Wazuh Active Agent](screenshots/screenshots/Screenshot%202026-12-21%20085348.png)
+
+**Description:**
+
+This screenshot shows the Wazuh SIEM endpoint management
+dashboard displaying an active Windows 11 agent.
+
+The monitored endpoint, SOC-SERVER (Agent ID: 001),
+is running Wazuh Agent version 4.14.8.
+
+The active status confirms that the agent is connected
+to the Wazuh infrastructure and available for
+security monitoring.
+
+**SOC Analyst Skills Demonstrated:**
+- Endpoint security monitoring
+- Wazuh agent management
+- Agent connectivity verification
+- SIEM infrastructure validation
+- ### Screenshot 2: Wazuh Security Rules and Alert Classification
+
+![Wazuh Security Rules Dashboard](screenshots/screenshots/Screenshot%202026-12-21%20090509.png)
+
+**Description:**
+
+This screenshot displays the Wazuh SIEM rule management
+dashboard, showing predefined security detection rules.
+
+The dashboard provides visibility into rule IDs,
+descriptions, associated rule groups, severity levels,
+and XML configuration files.
+
+The investigation included reviewing the Wazuh rule
+structure to understand how security events are
+categorized and assigned severity levels.
+
+**SOC Analyst Skills Demonstrated:**
+
+- SIEM detection rule analysis
+- Security event classification
+- Alert severity interpretation
+- Wazuh rule management
+- Security monitoring fundamentals
+### Screenshot 3: File Integrity Monitoring Events and Registry Changes
+
+[![Wazuh FIM Event Monitoring](screenshots/screenshots/Screenshot%202026-12-21%20090756.png)](screenshots/screenshots/Screenshot%202026-12-21%20090756.png)
+
+**Description:**
+
+This screenshot displays the Wazuh File Integrity
+Monitoring (FIM) dashboard for the Windows 11
+endpoint SOC-SERVER.
+
+The dashboard shows 288 FIM events recorded during
+the selected monitoring period.
+
+The visible events include modifications to Windows
+Registry entries under HKEY_LOCAL_MACHINE.
+
+The displayed events have an alert severity of
+Level 5.
+
+The investigation demonstrates how Wazuh provides
+visibility into monitored system changes and enables
+security analysts to review file integrity events.
+### Screenshot 4: Successful File Integrity Monitoring Detection
+
+![Wazuh FIM File Modification Alert](screenshots/screenshots/Screenshot%202026-12-21%20101744.png)
+
+**Description:**
+
+This screenshot demonstrates the successful detection
+of a file modification using Wazuh File Integrity
+Monitoring (FIM).
+
+During an authorized security test, the file
+C:\SOC-Lab\config.txt was modified on the Windows 11
+endpoint SOC-SERVER.
+
+Wazuh recorded the file modification and generated
+a security alert with severity Level 7.
+
+The FIM dashboard displays the monitored file path,
+the modification event, and the associated alert level.
+
+This evidence validates Wazuh's ability to detect
+changes to a monitored file and provide security
+analysts with actionable monitoring information.
+
+**Investigation Findings:**
+
+- Monitored endpoint: SOC-SERVER
+- Agent ID: 001
+- Monitored file: C:\SOC-Lab\config.txt
+- Event type: Modified
+- Alert severity: Level 7
+- Detection status: Successful
+- Activity classification: Authorized Testing
+
+**SOC Analyst Skills Demonstrated:**
+
+- File Integrity Monitoring (FIM)
+- Windows endpoint monitoring
+- SIEM alert investigation
+- File modification detection
+- Security event validation
+- Incident documentation
+**SOC Analyst Skills Demonstrated:**
+
+- File Integrity Monitoring (FIM)
+- Windows Registry monitoring
+- SIEM event analysis
+- Security alert investigation
+- Event timeline analysis
+- Endpoint security monitoring
+- ### Screenshot 5: File Modification and Integrity Analysis
+
+![Wazuh File Modification Details](screenshots/screenshots/Screenshot%202026-12-21%20102443.png)
+
+**Description:**
+
+This screenshot displays the detailed Wazuh FIM
+alert generated after an authorized modification
+to C:\SOC-Lab\config.txt.
+
+Wazuh detected the modification in real time.
+
+The investigation identified a file size increase
+from 56 bytes to 92 bytes.
+
+Wazuh also identified changes to the file's
+modification timestamp and cryptographic hashes,
+including MD5, SHA-1, and SHA-256.
+
+These findings demonstrate how file integrity
+monitoring can help analysts identify and
+investigate changes to monitored files.
+
+**SOC Analyst Skills Demonstrated:**
+- File integrity analysis
+- Real-time security monitoring
+- File metadata investigation
+- Cryptographic hash analysis
+- Security alert investigation
+- ### Screenshot 7: Wazuh File Integrity Monitoring Configuration
+
+![Wazuh FIM Configuration](screenshots/screenshots/Screenshot%202026-12-21%20092928.png)
+
+**Description:**
+
+This screenshot displays the Wazuh agent configuration
+file (ossec.conf) on the Windows 11 endpoint SOC-SERVER.
+
+The File Integrity Monitoring (FIM) module is enabled
+through the syscheck configuration section.
+
+The C:\SOC-Lab directory is configured for real-time
+monitoring with file attribute checking enabled.
+
+The configuration also specifies a scheduled
+integrity scan frequency of 43,200 seconds (12 hours).
+
+This configuration demonstrates the setup of
+endpoint file integrity monitoring within a
+controlled SOC analyst lab environment.
+
+**SOC Analyst Skills Demonstrated:**
+
+- Wazuh agent configuration
+- File Integrity Monitoring (FIM)
+- Real-time endpoint monitoring
+- XML configuration analysis
+- Windows endpoint security
+- Security monitoring implementation
