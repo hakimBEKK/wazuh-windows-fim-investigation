@@ -82,3 +82,4 @@ The Level 5 Windows Registry events in the earlier FIM overview provide addition
 ## Evidence Index
 
 The seven supporting screenshots are stored in [`screenshots/screenshots/`](../screenshots/screenshots/). This report references each image at the relevant investigation step.
+
